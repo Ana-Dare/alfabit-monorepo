@@ -1,0 +1,19 @@
+{
+  "name": "alfabit-monorepo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "trubo dev",
+    "build": "turbo biuld",
+    "check-types": "turbo check-types"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.1",
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "turbo": "^2.5.6"
+  }
+}
