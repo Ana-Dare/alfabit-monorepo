@@ -14,7 +14,7 @@
     "forceConsistentCasingInFileNames": true,
     "baseUrl": ".",
     "paths": {
-      "@alfabit/button": ["../packages/alfabit-button/src"]
+      "@anadare/alfabit-button": ["../packages/alfabit-button/src"]
     }
   },
   "include": ["src"],
